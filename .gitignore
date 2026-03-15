@@ -1,0 +1,24 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+db.sqlite3
+*.egg-info/
+*.log
+
+# uv / venv
+.venv/
+.uv/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/    
